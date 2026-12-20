@@ -1,0 +1,27 @@
+name: Task
+description: A concrete piece of technical work (1–3 days)
+type: Task
+projects: ["ciro-dev/1"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What needs to be done
+      description: Clear enough that anyone on the team could pick it up.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: How do we know it's done?
+      value: |
+        - [ ] 
+        - [ ] 
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes / links
+      description: Docs, designs, related issues (optional)
