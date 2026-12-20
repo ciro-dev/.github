@@ -1,0 +1,21 @@
+name: Feature
+description: A user-facing capability, broken into tasks
+type: Feature
+projects: ["ciro-dev/1"]
+body:
+  - type: textarea
+    id: story
+    attributes:
+      label: User story
+      value: "As a ___, I want ___ so that ___."
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      value: |
+        - [ ] 
+        - [ ] 
+    validations:
+      required: true
