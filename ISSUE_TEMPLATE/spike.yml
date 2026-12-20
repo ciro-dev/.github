@@ -1,0 +1,29 @@
+name: Spike
+description: Time-boxed research or AI experiment
+type: Spike
+projects: ["ciro-dev/1"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question to answer
+      description: What do we need to learn? e.g. "Which embedding model works best on our data?"
+    validations:
+      required: true
+  - type: dropdown
+    id: timebox
+    attributes:
+      label: Timebox
+      options:
+        - 1 day
+        - 2 days
+        - 3 days
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Expected output
+      description: What will exist when this is done? (comparison table, recommendation, prototype...)
+    validations:
+      required: true
